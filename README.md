@@ -2,6 +2,8 @@
 
 A collection of tools, lookup services and labs for security analysts, researchers, bug bounty hunters and fellow weirdos.
 
+Before submitting files, URLs, hashes, tokens or other data to external services, check their privacy and sharing policies. Use local tools for sensitive material unless you have explicit authorization to share it.
+
 ## Security distributions and workstations
 
 - [Kali Linux](https://www.kali.org/) - Debian-based distribution with penetration testing tools.
@@ -19,11 +21,7 @@ A collection of tools, lookup services and labs for security analysts, researche
 - [Whonix](https://www.whonix.org/) - Two-VM operating system that routes workstation traffic through Tor.
 - [Tails](https://tails.net/) - Portable live OS for private browsing through Tor.
 
-## Coordinated vulnerability disclosure
-
-- [Zero Day Initiative](https://www.zerodayinitiative.com/) - Program that coordinates vulnerability reports with affected vendors.
-
-## Vulnerability tracking and prioritization
+## Vulnerability intelligence
 
 - [CVE Details](https://www.cvedetails.com/) - Search CVEs by product, vendor or vulnerability type.
 - [CVE Program](https://www.cve.org/) - Official registry of CVE identifiers and vulnerability records.
@@ -32,6 +30,16 @@ A collection of tools, lookup services and labs for security analysts, researche
 - [CIRCL Vulnerability-Lookup](https://vulnerability.circl.lu/) - Search and correlate vulnerability reports from multiple sources.
 - [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) - Check which vulnerabilities CISA has documented as exploited in the wild.
 - [FIRST EPSS](https://www.first.org/epss/) - Estimate the probability of CVE exploitation in the next 30 days.
+- [NHS England Cyber Alerts](https://digital.nhs.uk/cyber-alerts) - Read security alerts relevant to health and care organizations.
+- [VulDB](https://vuldb.com/) - Look up vulnerability records by affected product.
+- [Exploit DB](https://www.exploit-db.com/) - Archive of public exploits and related vulnerability references.
+- [Rapid7](https://www.rapid7.com/db/) - Search Rapid7’s vulnerability and module database.
+- [CXSecurity](https://cxsecurity.com/exploit/) - Browse public vulnerability reports and proof-of-concept references.
+- [Vulners](https://vulners.com/) - Search vulnerability advisories and related security bulletins.
+- [Snyk](https://security.snyk.io/) - Look up vulnerabilities in open-source packages and container images.
+- [CERT/CC Vulnerability Notes Database](https://www.kb.cert.org/vuls/) - Read coordinated disclosure notes and vendor responses.
+- [GitHub Advisory Database](https://github.com/advisories/) - Search package advisories by ecosystem, identifier or severity.
+- [OSV](https://osv.dev/) - Check open-source package versions or commits for known vulnerabilities.
 
 ## Internet asset search
 
@@ -39,29 +47,7 @@ A collection of tools, lookup services and labs for security analysts, researche
 - [Censys](https://platform.censys.io/) - Search indexed hosts, certificates and web properties.
 - [ZoomEye](https://www.zoomeye.org/) - Search internet-facing devices and web services by fingerprint.
 - [HUNTER (hunter.how)](https://hunter.how/) - Search indexed internet services by protocol, product or certificate.
-
-## Data analysis
-
-- [CyberChef](https://gchq.github.io/CyberChef/) - Build browser-based recipes to decode, transform and inspect data.
-
-## Malware sandboxes
-
-- [Joe Sandbox](https://www.joesandbox.com/) - Inspect file behavior through automated sandbox reports.
-- [ANY.RUN](https://app.any.run/) - Interact with suspicious files in a sandbox and observe their behavior.
-- [Hybrid Analysis](https://hybrid-analysis.com/) - Search public sandbox reports or submit files for analysis.
-
-## URL, file and hash analysis
-
-- [VirusTotal](https://www.virustotal.com/) - Look up file hashes, URLs and domains across security engines.
-- [Jotti](https://virusscan.jotti.org/) - Scan a file with multiple antivirus engines.
-- [PolySwarm](https://polyswarm.network/scan) - Compare file verdicts from independent malware detection engines.
-- [OPSWAT MetaDefender Cloud](https://metadefender.opswat.com/) - Scan files with multiple engines and look up hash reports.
-- [Intezer](https://analyze.intezer.com/) - Analyze suspicious files and identify code shared with known malware.
-- [urlscan.io](https://urlscan.io/) - Inspect a page’s screenshot, HTTP requests and contacted domains.
-- [URLVoid](https://www.urlvoid.com/) - Check a website’s reputation across blocklists.
-- [InQuest Labs](https://labs.inquest.net/) - Browse threat indicators and research on suspicious documents.
-- [CyberGordon](https://cybergordon.com/) - Look up indicators across multiple threat intelligence sources.
-- [YARAify](https://yaraify.abuse.ch/) - Scan files with YARA rules and search for rule matches.
+- [GrayHatWarfare](https://buckets.grayhatwarfare.com/) - Search indexed files and publicly accessible cloud storage buckets.
 
 ## Threat intelligence
 
@@ -78,55 +64,73 @@ A collection of tools, lookup services and labs for security analysts, researche
 - [MITRE ATT&CK](https://attack.mitre.org/) - Map observed adversary behavior to documented tactics and techniques.
 - [Malpedia](https://malpedia.caad.fkie.fraunhofer.de/) - Look up malware families, aliases and research references.
 - [MISP](https://www.misp-project.org/) - Correlate threat indicators and share intelligence with trusted communities.
+- [ThreatFox](https://threatfox.abuse.ch/) - Search indicators of compromise associated with malware.
+- [MITRE D3FEND](https://d3fend.mitre.org/) - Explore defensive techniques and their relationships to offensive techniques.
 
-## Phishing and spam
+## Malware analysis and sandboxes
+
+- [Joe Sandbox](https://www.joesandbox.com/) - Inspect file behavior through automated sandbox reports.
+- [ANY.RUN](https://app.any.run/) - Interact with suspicious files in a sandbox and observe their behavior.
+- [Hybrid Analysis](https://hybrid-analysis.com/) - Search public sandbox reports or submit files for analysis.
+- [MalwareBazaar](https://bazaar.abuse.ch/) - Browse malware samples, hashes and associated metadata.
+- [capa](https://github.com/mandiant/capa) - Identify capabilities in executable files.
+
+## URL, file and hash analysis
+
+- [VirusTotal](https://www.virustotal.com/) - Look up file hashes, URLs and domains across security engines.
+- [Jotti](https://virusscan.jotti.org/) - Scan a file with multiple antivirus engines.
+- [PolySwarm](https://polyswarm.network/scan) - Compare file verdicts from independent malware detection engines.
+- [OPSWAT MetaDefender Cloud](https://metadefender.opswat.com/) - Scan files with multiple engines and look up hash reports.
+- [Intezer](https://analyze.intezer.com/) - Analyze suspicious files and identify code shared with known malware.
+- [urlscan.io](https://urlscan.io/) - Inspect a page’s screenshot, HTTP requests and contacted domains.
+- [URLVoid](https://www.urlvoid.com/) - Check a website’s reputation across blocklists.
+- [CyberGordon](https://cybergordon.com/) - Look up indicators across multiple threat intelligence sources.
+- [YARAify](https://yaraify.abuse.ch/) - Scan files with YARA rules and search for rule matches.
+- [Filescan.io](https://www.filescan.io/) - Analyze suspicious files through automated malware analysis.
+
+## Detection engineering
+
+- [Sigma](https://sigmahq.io/) - Write and share platform-independent detection rules for log events.
+- [YARA](https://virustotal.github.io/yara/) - Identify and classify files using pattern-matching rules.
+- [YARA-X](https://github.com/VirusTotal/yara-x) - Use a Rust-based implementation of YARA for pattern matching and malware identification.
+
+## Ransomware intelligence and recovery
+
+- [ID Ransomware](https://id-ransomware.malwarehunterteam.com/index.php) - Identify a ransomware family from a ransom note or encrypted sample.
+- [No More Ransom](https://www.nomoreransom.org/en/decryption-tools.html) - Find a decryptor for a supported ransomware family.
+- [RansomLook](https://www.ransomlook.io/) - Monitor public posts from ransomware leak sites.
+- [Ransomware Live](https://www.ransomware.live/) - Track ransomware group activity and reported victim claims.
+
+## Email security and phishing
 
 - [PhishTank](https://www.phishtank.com/) - Check reported phishing URLs and review community verdicts.
 - [CheckPhish](https://checkphish.bolster.ai/) - Scan a suspicious URL for phishing and brand impersonation.
 - [CleanTalk](https://cleantalk.org/blacklists) - Check whether an IP or email address appears in spam reports.
 - [InboxShield](https://inbox.shipbastion.com/) - Check email deliverability and sender configuration.
+- [MXToolbox](https://mxtoolbox.com/) - Inspect mail routing, DNS records and email authentication.
+- [MultiRBL](https://multirbl.valli.org/) - Check an IP address against multiple DNS-based blocklists.
 
 ## Breach monitoring
 
 - [Have I Been Pwned](https://haveibeenpwned.com/) - Check whether an email address appears in known data breaches.
-- [Breach Directory](https://breachdirectory.org/) - Look up records exposed in publicly reported breaches.
 - [DeHashed](https://dehashed.com/) - Search breach records for exposed account details.
 
-## Security advisories and vulnerability databases
-
-- [NHS England Cyber Alerts](https://digital.nhs.uk/cyber-alerts) - Read security alerts relevant to health and care organizations.
-- [VulDB](https://vuldb.com/) - Look up vulnerability records by affected product.
-- [Exploit DB](https://www.exploit-db.com/) - Archive of public exploits and related vulnerability references.
-- [Rapid7](https://www.rapid7.com/db/) - Search Rapid7’s vulnerability and module database.
-- [CXSecurity](https://cxsecurity.com/exploit/) - Browse public vulnerability reports and proof-of-concept references.
-- [Vulners](https://vulners.com/) - Search vulnerability advisories and related security bulletins.
-- [Snyk](https://security.snyk.io/) - Look up vulnerabilities in open-source packages and container images.
-- [CERT/CC Vulnerability Notes Database](https://www.kb.cert.org/vuls/) - Read coordinated disclosure notes and vendor responses.
-- [GitHub Advisory Database](https://github.com/advisories/) - Search package advisories by ecosystem, identifier or severity.
-- [OSV](https://osv.dev/) - Check open-source package versions or commits for known vulnerabilities.
-
-## Honeypots
-
-- [Thinkst Canary](https://canary.tools/) - Deploy decoy systems that alert on unexpected access.
-
-## IP and domain reputation
-
-- [AbuseIPDB](https://www.abuseipdb.com/) - Look up abuse reports and confidence scores for an IP address.
-
-## Network diagnostics
+## Network analysis and reputation
 
 - [IPVoid](https://www.ipvoid.com/) - Check IP reputation and run network lookups.
-- [MXToolbox](https://mxtoolbox.com/) - Inspect mail routing, DNS records and email authentication.
 - [Wireshark](https://www.wireshark.org/) - Capture packets and inspect network protocols.
 - [RIPEstat](https://stat.ripe.net/) - Look up IP prefixes, origin ASNs and routing history.
+- [AbuseIPDB](https://www.abuseipdb.com/) - Look up abuse reports and confidence scores for an IP address.
+- [Zeek](https://zeek.org/) - Analyze network traffic and generate structured protocol logs.
+- [Suricata](https://suricata.io/) - Detect network threats using IDS, IPS and network security monitoring.
 
-## Remote browsers
+## DNS
 
-- [Browserling](https://www.browserling.com/) - Open websites in a remotely hosted browser.
-
-## Mail server diagnostics
-
-- [MultiRBL](https://multirbl.valli.org/) - Check an IP address against multiple DNS-based blocklists.
+- [Zonemaster](https://www.zonemaster.net/en/run-test) - Test DNS delegation and authoritative server configuration.
+- [DNSSEC Debugger](https://dnssec-debugger.verisignlabs.com/) - Trace a domain’s DNSSEC chain of trust.
+- [DNSChecker](https://dnschecker.org/all-dns-records-of-domain.php) - Look up DNS records across geographically distributed resolvers.
+- [DNSDumpster](https://dnsdumpster.com/) - Map a domain’s DNS records and associated infrastructure.
+- [ViewDNS.info](https://viewdns.info/) - Run DNS, reverse IP and domain history lookups.
 
 ## TLS and certificate transparency
 
@@ -137,14 +141,7 @@ A collection of tools, lookup services and labs for security analysts, researche
 
 - [WhatWeb](https://github.com/urbanadventurer/WhatWeb) - Identify web technologies from HTTP responses.
 - [BuiltWith](https://builtwith.com/) - Look up the software and services behind a website.
-- [FaviconDatabase](https://wiki.owasp.org/index.php/OWASP_favicon_database) - Reference database of favicons associated with web applications.
 - [Favi](https://www.favihash.com/) - Hash a favicon to identify sites using the same icon.
-
-## Reverse Image Search
-
-- [TinEye](https://tineye.com/) - Find copies and modified versions of an image.
-- [Bing Visual Search](https://www.bing.com/visualsearch) - Search the web using an image or a selected region.
-- [Yandex Image](https://yandex.com/images/) - Find similar images and pages that contain them.
 
 ## Website performance and security
 
@@ -152,17 +149,13 @@ A collection of tools, lookup services and labs for security analysts, researche
 - [Sucuri SiteCheck](https://sitecheck.sucuri.net/) - Check a public website for visible malware and blocklist warnings.
 - [Security Headers](https://securityheaders.com/) - Review the security headers returned by a website.
 
+## Remote browsers
+
+- [Browserling](https://www.browserling.com/) - Open websites in a remotely hosted browser.
+
 ## Web archives
 
 - [Wayback Machine](https://web.archive.org/) - Browse historical snapshots of websites.
-
-## DNS
-
-- [Zonemaster](https://www.zonemaster.net/en/run-test) - Test DNS delegation and authoritative server configuration.
-- [DNSSEC Debugger](https://dnssec-debugger.verisignlabs.com/) - Trace a domain’s DNSSEC chain of trust.
-- [DNSChecker](https://dnschecker.org/all-dns-records-of-domain.php) - Look up DNS records across geographically distributed resolvers.
-- [DNSDumpster](https://dnsdumpster.com/) - Map a domain’s DNS records and associated infrastructure.
-- [ViewDNS.info](https://viewdns.info/) - Run DNS, reverse IP and domain history lookups.
 
 ## Browser leaks
 
@@ -171,18 +164,21 @@ A collection of tools, lookup services and labs for security analysts, researche
 - [Cover Your Tracks](https://coveryourtracks.eff.org/) - Test browser fingerprint uniqueness and tracking protection.
 - [IP Leak](https://ipleak.net/) - Check the public IP and DNS resolvers visible to websites.
 
+## Privacy
+
+- [Privacy Sexy](https://privacy.sexy/) - Browse privacy and hardening scripts for desktop operating systems.
+
+## Data analysis and decoding
+
+- [CyberChef](https://gchq.github.io/CyberChef/) - Build browser-based recipes to decode, transform and inspect data.
+- [UnPHP](https://www.unphp.net/) - Unpack and inspect obfuscated PHP code.
+- [JWT](https://jwt.io/) - Inspect the header, payload and signature of a JSON Web Token.
+
 ## Password hashes
 
 - [CrackStation](https://crackstation.net/) - Check unsalted password hashes against precomputed lookup tables.
 - [Hashes](https://hashes.com/en/decrypt/hash) - Look up known plaintext matches for password hashes.
 - [Online Hash Crack](https://www.onlinehashcrack.com/) - Cloud service for password recovery and hash auditing.
-
-## Decoders
-
-- [Base64](https://www.base64decode.org/) - Encode or decode Base64 text in a browser.
-- [cryptii](https://cryptii.com/) - Chain encoding, decoding and cipher operations in a browser.
-- [UnPHP](https://www.unphp.net/) - Unpack and inspect obfuscated PHP code.
-- [JWT](https://jwt.io/) - Inspect the header, payload and signature of a JSON Web Token.
 
 ## OSINT
 
@@ -190,6 +186,77 @@ A collection of tools, lookup services and labs for security analysts, researche
 - [Stolen Camera Finder](https://www.stolencamerafinder.com/) - Find photos sharing a camera serial number in their metadata.
 - [OSINT Framework](https://osintframework.com/) - Browse investigation tools by the type of information you have.
 - [ReconMap](https://reconmap.org/) - Estimate where a photo was taken.
+- [TinEye](https://tineye.com/) - Find copies and modified versions of an image.
+- [Bing Visual Search](https://www.bing.com/visualsearch) - Search the web using an image or a selected region.
+- [Yandex Image](https://yandex.com/images/) - Find similar images and pages that contain them.
+
+## Honeypots
+
+- [Thinkst Canary](https://canary.tools/) - Deploy decoy systems that alert on unexpected access.
+
+## Vulnerability scanners
+
+- [OpenVAS](https://www.openvas.org/) - Scan systems for known vulnerabilities and configuration issues.
+
+## Pentesting tools
+
+- [Metasploit](https://github.com/rapid7/metasploit-framework) - Modular framework for penetration testing and vulnerability validation.
+- [Nmap](https://nmap.org/) - Identify network hosts, open ports and exposed services.
+- [WPScan](https://github.com/wpscanteam/wpscan) - Assess WordPress installations for known security issues.
+- [Kali Tools](https://www.kali.org/tools/) - Browse documentation for tools packaged in Kali Linux.
+- [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) - Community reference on vulnerability classes and security testing examples.
+- [PentestBook](https://pentestbook.six2dez.com/) - Field notes organized by penetration testing phase.
+- [Checklist](https://github.com/netbiosX/Checklists) - Checklists for planning and reviewing penetration tests.
+- [Impacket](https://github.com/fortra/impacket) - Python library for working with Windows network protocols.
+- [Amsi Fail](https://amsi.fail/) - Research resource on limitations of the Windows Antimalware Scan Interface.
+
+## Living off the land binaries
+
+- [GTFOBins](https://gtfobins.github.io/) - Reference on security-relevant behavior of Unix binaries.
+- [LOLBAS](https://lolbas-project.github.io/) - Catalog of Windows binaries, scripts and libraries associated with abuse.
+
+## Application security
+
+- [OWASP Top 10](https://owasp.org/projects/top-ten) - Reference for critical web application security risks.
+- [OWASP API Security](https://owasp.org/www-project-api-security/) - Explore common API security risks and mitigation strategies.
+- [OWASP ASVS](https://asvs.owasp.org/) - Security requirements for developing and testing web applications.
+- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) - Practical guidance for secure software development.
+
+## Cloud and software supply chain security
+
+- [Prowler](https://github.com/prowler-cloud/prowler) - Assess cloud infrastructure security and compliance.
+- [Trivy](https://trivy.dev/) - Scan containers, repositories and infrastructure configurations for security issues.
+- [SLSA](https://slsa.dev/) - Framework for securing software supply chains and build processes.
+- [Sigstore](https://www.sigstore.dev/) - Sign and verify software artifacts.
+
+## OT and ICS security
+
+- [MITRE ATT&CK for ICS](https://attack.mitre.org/matrices/ics/) - Explore adversary tactics and techniques targeting industrial control systems.
+- [CISA ICS Advisories](https://www.cisa.gov/news-events/ics-advisories) - Track vulnerabilities and security advisories affecting industrial systems.
+- [Siemens ProductCERT](https://productcert.siemens.com/) - Browse security advisories for Siemens products.
+- [Dragos Threat Intelligence](https://www.dragos.com/threat-intelligence) - Explore threats targeting operational technology.
+- [Kaspersky ICS CERT](https://ics-cert.kaspersky.com/) - Browse industrial security research, advisories and threat reports.
+
+## Digital forensics
+
+- [Volatility](https://volatilityfoundation.org/) - Extract processes, network connections and other artifacts from memory images.
+- [Autopsy](https://www.autopsy.com/) - Examine disk images, recover files and reconstruct forensic timelines.
+
+## Reverse engineering
+
+- [GDB](https://www.gnu.org/software/gdb/) - Debug native programs and inspect their runtime state.
+- [IDA Free](https://hex-rays.com/ida-free) - Disassemble and analyze binaries with the free edition of IDA.
+- [Ghidra](https://ghidra-sre.org/) - Disassemble and decompile binaries in a reverse engineering suite.
+- [x64dbg](https://x64dbg.com/) - Debug Windows applications on x86 and x64.
+- [radare2](https://www.radare.org/r/) - Inspect, disassemble and debug binaries from the command line.
+
+## Bug bounty and coordinated vulnerability disclosure
+
+- [OpenBugBounty](https://www.openbugbounty.org/) - Platform for coordinated reporting of web vulnerabilities.
+- [Intigriti](https://www.intigriti.com/) - Find bug bounty programs and review their testing scope.
+- [HackerOne](https://hackerone.com/) - Find disclosure programs and browse publicly disclosed reports.
+- [Bugcrowd](https://bugcrowd.com/) - Browse crowdsourced security programs and their participation rules.
+- [Zero Day Initiative](https://www.zerodayinitiative.com/) - Program that coordinates vulnerability reports with affected vendors.
 
 ## Training labs and CTFs
 
@@ -213,67 +280,10 @@ A collection of tools, lookup services and labs for security analysts, researche
 - [Practical DevSecOps](https://www.practical-devsecops.com/) - Learn to integrate security checks into development pipelines.
 - [Hacksplaining](https://www.hacksplaining.com/lessons) - Explore common software vulnerabilities through interactive lessons.
 - [DarkRelay](https://www.darkrelay.com/) - Cybersecurity training and hands-on labs from DarkRelay.
-- [AttackDefense](https://public.attackdefense.com/) - Practice security techniques in hosted lab environments.
 - [Flaws](http://flaws.cloud/) - AWS challenge series about cloud security misconfigurations.
+- [Malware Traffic Analysis](https://www.malware-traffic-analysis.net/) - Practice malware traffic analysis using packet captures and exercises.
 
-## Ransomware identification and recovery
-
-- [ID Ransomware](https://id-ransomware.malwarehunterteam.com/index.php) - Identify a ransomware family from a ransom note or encrypted sample.
-- [No More Ransom](https://www.nomoreransom.org/en/decryption-tools.html) - Find a decryptor for a supported ransomware family.
-
-## Ransomware tracking
-
-- [RansomLook](https://www.ransomlook.io/) - Monitor public posts from ransomware leak sites.
-- [RansomwareGang](https://github.com/fastfire/deepdarkCTI/blob/main/ransomware_gang.md) - Browse a research directory of ransomware groups.
-- [Ransomware Live](https://www.ransomware.live/) - Track ransomware group activity and reported victim claims.
-
-## Cloud storage search
-
-- [GrayHatWarfare](https://buckets.grayhatwarfare.com/) - Search indexed files and publicly accessible cloud storage buckets.
-
-## Living off the land binaries
-
-- [GTFOBins](https://gtfobins.github.io/) - Reference on security-relevant behavior of Unix binaries.
-- [LOLBAS](https://lolbas-project.github.io/) - Catalog of Windows binaries, scripts and libraries associated with abuse.
-
-## Bug bounty platforms
-
-- [OpenBugBounty](https://www.openbugbounty.org/) - Platform for coordinated reporting of web vulnerabilities.
-- [Intigriti](https://www.intigriti.com/) - Find bug bounty programs and review their testing scope.
-- [HackerOne](https://hackerone.com/) - Find disclosure programs and browse publicly disclosed reports.
-- [Bugcrowd](https://bugcrowd.com/) - Browse crowdsourced security programs and their participation rules.
-
-## Vulnerability scanners
-
-- [OpenVAS](https://www.openvas.org/) - Scan systems for known vulnerabilities and configuration issues.
-
-## Pentesting tools
-
-- [Metasploit](https://github.com/rapid7/metasploit-framework) - Modular framework for penetration testing and vulnerability validation.
-- [Nmap](https://nmap.org/) - Identify network hosts, open ports and exposed services.
-- [WPScan](https://github.com/wpscanteam/wpscan) - Assess WordPress installations for known security issues.
-- [Kali Tools](https://www.kali.org/tools/) - Browse documentation for tools packaged in Kali Linux.
-- [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) - Community reference on vulnerability classes and security testing examples.
-- [PentestBook](https://pentestbook.six2dez.com/) - Field notes organized by penetration testing phase.
-- [Checklist](https://github.com/netbiosX/Checklists) - Checklists for planning and reviewing penetration tests.
-- [Impacket](https://github.com/fortra/impacket) - Python library for working with Windows network protocols.
-- [Amsi Fail](https://amsi.fail/) - Research resource on limitations of the Windows Antimalware Scan Interface.
-
-## Security advice and guidance
-
-- [The National Cyber Security Centre](https://www.ncsc.gov.uk/section/advice-guidance/all-topics) - UK guidance on protecting devices, services and organizations.
-- [Políticas de seguridad para la pyme](https://www.incibe.es/protege-tu-empresa/herramientas/politicas) - Spanish-language security policy templates for small businesses.
-
-## Cybersecurity resources and knowledge base
-
-- [SANS Resources](https://www.sans.org/security-resources/) - Browse security white papers, posters and reference materials.
-- [Cybersecurity guide](https://cybersecurityguide.org/resources/) - Explore cybersecurity education, career paths and learning resources.
-- [US Homeland Security - Cybersecurity Resources](https://www.dhs.gov/science-and-technology/cybersecurity-resources) - Browse cybersecurity resources from the US Department of Homeland Security.
-- [NICCS](https://niccs.cisa.gov/cybersecurity-career-resources/additional-resources) - Explore US cybersecurity training and workforce development resources.
-- [NIST](https://csrc.nist.gov/) - Find NIST security standards, publications and research projects.
-- [Security Acronyms](https://github.com/cloudsecurelab/security-acronyms) - Look up abbreviations used in cybersecurity.
-
-## Wikis
+## Wikis and technical references
 
 - [HackTricks](https://book.hacktricks.wiki/) - Search a community handbook of security testing techniques.
 - [RedTeamRecipe](https://redteamrecipe.com/) - Browse red team research notes and technical articles.
@@ -283,35 +293,30 @@ A collection of tools, lookup services and labs for security analysts, researche
 - [PentestEverything](https://viperone.gitbook.io/pentest-everything) - Browse practical notes organized by penetration testing topic.
 - [Application Security](https://appsecwiki.com/#/) - Browse application security references by topic.
 
+## Security guidance and knowledge base
+
+- [The National Cyber Security Centre](https://www.ncsc.gov.uk/section/advice-guidance/all-topics) - UK guidance on protecting devices, services and organizations.
+- [Políticas de seguridad para la pyme](https://www.incibe.es/protege-tu-empresa/herramientas/politicas) - Spanish-language security policy templates for small businesses.
+- [SANS Resources](https://www.sans.org/security-resources/) - Browse security white papers, posters and reference materials.
+- [Cybersecurity guide](https://cybersecurityguide.org/resources/) - Explore cybersecurity education, career paths and learning resources.
+- [US Homeland Security - Cybersecurity Resources](https://www.dhs.gov/science-and-technology/cybersecurity-resources) - Browse cybersecurity resources from the US Department of Homeland Security.
+- [NICCS](https://niccs.cisa.gov/cybersecurity-career-resources/additional-resources) - Explore US cybersecurity training and workforce development resources.
+- [NIST](https://csrc.nist.gov/) - Find NIST security standards, publications and research projects.
+- [Security Acronyms](https://github.com/cloudsecurelab/security-acronyms) - Look up abbreviations used in cybersecurity.
+- [Open Security Architecture](https://www.opensecurityarchitecture.org/) - Explore open security architecture patterns and controls.
+
 ## Roadmaps
 
 - [Cyber Security Expert](https://roadmap.sh/cyber-security) - Follow a skills roadmap for learning cybersecurity.
 - [Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/) - Compare security certifications by domain and experience level.
 
-## Digital forensics
-
-- [Volatility](https://volatilityfoundation.org/) - Extract processes, network connections and other artifacts from memory images.
-- [Autopsy](https://www.autopsy.com/) - Examine disk images, recover files and reconstruct forensic timelines.
-
-## Reverse Engineering
-
-- [GDB](https://www.gnu.org/software/gdb/) - Debug native programs and inspect their runtime state.
-- [IDA Free](https://hex-rays.com/ida-free) - Disassemble and analyze binaries with the free edition of IDA.
-- [Ghidra](https://ghidra-sre.org/) - Disassemble and decompile binaries in a reverse engineering suite.
-- [OllyDbg](http://www.ollydbg.de/) - Debug and inspect 32-bit Windows binaries.
-- [radare2](https://www.radare.org/r/) - Inspect, disassemble and debug binaries from the command line.
-
-## Attack maps
+## Internet threat visualization
 
 For the SOC wall when the CISO visits.
 
-- [Digital Attack Map](https://www.digitalattackmap.com/) - Explore geographic patterns in observed DDoS traffic.
 - [Outbreak Threat Map](https://fortiguard.fortinet.com/threat-map) - Visualize threat activity reported by FortiGuard.
 - [Live Cyber Threat Map](https://threatmap.checkpoint.com/) - View attack activity observed by Check Point sensors.
-
-## Privacy
-
-- [Privacy Sexy](https://privacy.sexy/) - Browse privacy and hardening scripts for desktop operating systems.
+- [Cloudflare Radar](https://radar.cloudflare.com/security/network-layer) - Explore network-layer attack trends and DDoS statistics.
 
 ## Fun
 
