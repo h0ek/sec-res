@@ -170,6 +170,7 @@ A collection of tools, lookup services and labs for security analysts, researche
 - [Extension Detector](https://z0ccc.github.io/extension-detector/) - Test which browser extensions a website can detect.
 - [Cover Your Tracks](https://coveryourtracks.eff.org/) - Test browser fingerprint uniqueness and tracking protection.
 - [IP Leak](https://ipleak.net/) - Check the public IP and DNS resolvers visible to websites.
+- [MyIPScan VPN Leak Test](https://myipscan.net/tools/vpn-leak-test) - Check whether the public IP, DNS resolvers, WebRTC candidates and IPv6 address reveal the real connection while a VPN is on.
 
 ## Password hashes
 
