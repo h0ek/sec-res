@@ -131,7 +131,7 @@ Before submitting files, URLs, hashes, tokens or other data to external services
 - [DNSChecker](https://dnschecker.org/all-dns-records-of-domain.php) - Look up DNS records across geographically distributed resolvers.
 - [DNSDumpster](https://dnsdumpster.com/) - Map a domain’s DNS records and associated infrastructure.
 - [ViewDNS.info](https://viewdns.info/) - Run DNS, reverse IP and domain history lookups.
-- [12happy DNS Propagation Checker](https://www.12hpy.com/tools/dns-propagation-checker) - Compare the authoritative nameservers' answer with Google, Cloudflare and Quad9 resolvers in New York, Amsterdam and Tel Aviv, with remaining TTL.
+- [12happy DNS Propagation Checker](https://www.12hpy.com/tools/dns-propagation-checker) - Compare authoritative and public DNS resolver responses across multiple regions, including remaining TTL.
 
 ## TLS and certificate transparency
 
