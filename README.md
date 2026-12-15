@@ -137,6 +137,7 @@ Before submitting files, URLs, hashes, tokens or other data to external services
 
 - [SSL Labs](https://www.ssllabs.com/ssltest/) - Test a public server’s TLS configuration and certificate chain.
 - [crt.sh](https://crt.sh/) - Search public Certificate Transparency logs.
+- [12happy SSL Checker](https://www.12hpy.com/tools/ssl-checker) - Check a site's certificate validity, expiry date and days left.
 
 ## Website fingerprinting
 
