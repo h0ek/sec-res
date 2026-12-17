@@ -105,6 +105,7 @@ Before submitting files, URLs, hashes, tokens or other data to external services
 
 - [PhishTank](https://www.phishtank.com/) - Check reported phishing URLs and review community verdicts.
 - [CheckPhish](https://checkphish.bolster.ai/) - Scan a suspicious URL for phishing and brand impersonation.
+-  [Impostro](https://impostro.com/lookalike-domain-checker) - Check which lookalike domains impersonating a brand resolve, free with no account.
 - [CleanTalk](https://cleantalk.org/blacklists) - Check whether an IP or email address appears in spam reports.
 - [InboxShield](https://inbox.shipbastion.com/) - Check email deliverability and sender configuration.
 - [MXToolbox](https://mxtoolbox.com/) - Inspect mail routing, DNS records and email authentication.
