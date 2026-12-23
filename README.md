@@ -87,6 +87,7 @@ Before submitting files, URLs, hashes, tokens or other data to external services
 - [CyberGordon](https://cybergordon.com/) - Look up indicators across multiple threat intelligence sources.
 - [YARAify](https://yaraify.abuse.ch/) - Scan files with YARA rules and search for rule matches.
 - [Filescan.io](https://www.filescan.io/) - Analyze suspicious files through automated malware analysis.
+- [Scanify](https://scanify.to/) - Check a link, file or IP address for signs of phishing and malware.
 
 ## Detection engineering
 
