@@ -88,6 +88,7 @@ Before submitting files, URLs, hashes, tokens or other data to external services
 - [YARAify](https://yaraify.abuse.ch/) - Scan files with YARA rules and search for rule matches.
 - [Filescan.io](https://www.filescan.io/) - Analyze suspicious files through automated malware analysis.
 - [Scanify](https://scanify.to/) - Check a link, file or IP address for signs of phishing and malware.
+- [ScanMalware](https://scanmalware.com/) - Analyze a URL in isolated environments for phishing and malware, with AI review of suspicious pages and searchable past scans.
 
 ## Detection engineering
 
