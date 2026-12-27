@@ -167,6 +167,7 @@ Before submitting files, URLs, hashes, tokens or other data to external services
 - [Extension Detector](https://z0ccc.github.io/extension-detector/) - Test which browser extensions a website can detect.
 - [Cover Your Tracks](https://coveryourtracks.eff.org/) - Test browser fingerprint uniqueness and tracking protection.
 - [IP Leak](https://ipleak.net/) - Check the public IP and DNS resolvers visible to websites.
+- [AnonymFlow DNS Leak Test](https://www.anonymflow.com/en/tools/dns-leak-test) - Send single-use DNS lookups and list the resolvers that answered and their country.
 
 ## Privacy
 
